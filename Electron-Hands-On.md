@@ -447,7 +447,7 @@ function saveAsPDF(win, path, cb) {
       cb(error);
       return;
     }
-    fs.writeFile(path, data, cb);
+    require('fs').writeFile(path, data, cb);
   })
 }
 ```
