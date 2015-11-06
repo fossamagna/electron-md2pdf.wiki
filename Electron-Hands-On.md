@@ -170,7 +170,8 @@ const template = [
 ];
 
 if (process.platform == 'darwin') {
-  const name = require('app').getName();
+  const app = require('app');
+  const name = app.getName();
   template.unshift({
     label: name,
     submenu: [
