@@ -471,6 +471,9 @@ $ npm run-script build
 
 以上で今回のハンズオンの内容は終了です。
 
+ここまでのハンズオンの完成版は [こちら](https://github.com/fossamagna/electron-md2pdf-hands-on/releases/tag/v0.1.0) です。
+参考にしてください。
+
 ## 時間のあまった人はやってみて
 
 * PDF出力時のオプションを変えてみる。
